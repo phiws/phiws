@@ -1,7 +1,7 @@
 <h1 align="center">Hi, Fume was here.</h1>
 <h3 align="center">A passionate Frontend Developer, music addict, and Tech & Setup Enthusiast tho 🦉</h3>
 
-- 🌱 I’m currently learning **Software Engineering, Flutter, & Modern Web Stack**
+- 🌱 I’m Human
 
 - 👨‍💻 All of my projects are available at [https://fumegames.carrd.co/](https://fumegames.carrd.co/)
 
