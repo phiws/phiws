@@ -5,7 +5,7 @@
 
 - 👨‍💻 All of my projects are available at [https://fumegames.carrd.co/](https://fumegames.carrd.co/)
 
-- ⚡ Fun fact **Im just 5'4 xD**
+- ⚡ Fun fact **i like Mac DeMarco & Strawbery guy and Tame Impala**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
